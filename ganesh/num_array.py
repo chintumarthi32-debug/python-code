@@ -1,0 +1,2 @@
+if operation == "+":
+    result s[::]
